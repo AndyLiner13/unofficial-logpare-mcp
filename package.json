@@ -1,0 +1,59 @@
+{
+	"name": "unofficial-logpare-mcp",
+	"version": "1.0.0",
+	"description": "Unofficial MCP server package exposing logpare log compression tools for AI agents",
+	"type": "module",
+	"main": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"bin": {
+		"unofficial-logpare-mcp": "./dist/cli.js"
+	},
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.js"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"scripts": {
+		"build": "tsup",
+		"dev": "tsup --watch",
+		"prepack": "npm run build",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"keywords": [
+		"logpare",
+		"mcp",
+		"model-context-protocol",
+		"log-compression",
+		"ai-agents",
+		"ucp",
+		"ucp-ready"
+	],
+	"author": "Jeff Green <contact@hirejeffgreen.com>",
+	"license": "MIT",
+	"homepage": "https://github.com/logpare/logpare/tree/main/packages/mcp",
+	"bugs": {
+		"url": "https://github.com/logpare/logpare/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/logpare/logpare",
+		"directory": "packages/mcp"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/sdk": "^1.25.2",
+		"logpare": "^0.1.0",
+		"zod": "^3.25.0"
+	},
+	"devDependencies": {
+		"@types/node": "^20.10.0",
+		"tsup": "^8.0.0",
+		"typescript": "^5.3.3",
+		"vitest": "^1.0.0"
+	}
+}
